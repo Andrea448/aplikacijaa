@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LADY´S STRONGHOLD</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <script>src="script.js"</script>
+  <!-- ALERT -->
+   <div class="alert alert-dark alert-dismissible fade show text-center mb-0" role="alert">
+  💪 20% popusta za nove članove!
+  <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+</div>
+
+    <!-- ============================================
+         NAVIGACIJA + HERO — radi: [Lead Dev]
+         Branch: feature/hero-navigacija
+         ============================================ -->
+
+    <!-- TODO: Navbar — crna pozadina, logo "IronZone",
+         linkovi: Programi, Cjenik, Raspored, Kontakt,
+         gumb "Postani član" (akcent boja).
+
+         Hero: tamna pozadina s backgroundom,
+         min-height 100vh, snažan naslov (display-1),
+         podnaslov, CTA gumb. Opcionalno: countdown
+         ili statistike (npr. "500+ članova"). -->
+<!-- NAVBAR                                                 HELENA BARAĆ-->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+        <img src="img/Snimka zaslona 2026-04-01 231727.png" alt="" width="200px">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="nav">
+            <ul class="navbar-nav align-items-center">
+                <li class="nav-item"><a class="nav-link" href="#treneri">Treneri</a></li>
+                <li class="nav-item"><a class="nav-link" href="#programi">Programi</a></li>
+                <li class="nav-item"><a class="nav-link" href="#cjenik">Cijene</a></li>
+                <li class="nav-item"><a class="nav-link" href="#raspored">Raspored</a></li>
+                <li class="nav-item"><a class="nav-link" href="#faq">Faq</a></li>
+                <li class="nav-item"><a class="nav-link" href="#kontakt">Kontakt</a></li>
+                <li class="nav-item ms-3">
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#bsModal">
+                        Postani član
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- HERO (SLICNO SLICI)                                 HELENA BARAĆ-->
+<section class="hero d-flex align-items-center justify-content-center text-center">
+  <div class="container text-white">
+    <div class="row justify-content-center">
+      <div class="col-12">
+        <h1 class="display-2" style="color: #E8A9B5; font-size: 100px;" >LADY´S STRONGHOLD</h1>
+        <p style="font-size: 40px; color: #F2C6CF;">WOMEN´S ONLY GYM</p>
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#bsModal">
+          Postani član
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- ============================================
+         PROGRAMI / USLUGE — radi: [UI Dev]
+         Branch: feature/programi
+         ============================================ -->
+
+    <!-- TODO: Sekcija "Naši programi".
+         Min. 6 kartica u gridu (col-md-4):
+         - Osobni trening
+         - Grupni fitnes
+         - CrossFit
+         - Yoga & Stretching
+         - Prehrana & Dijetetika
+         - Kardio zona
+
+         Svaka kartica: ikona (emoji), naziv, kratki opis,
+         trajanje/frekvencija, gumb "Saznaj više". -->
+         <!-- TRENERI (kao na slici) -->
+<section class="container py-5 text-center" id="treneri">
+  <h2 class="mb-5">Treneri</h2>
+  <div class="row justify-content-center">
+
+    <div class="col-md-3 mb-4">
+      <div class="card trainer-card">
+        <img src="img/grupni trening.jpeg" class="card-img-top">
+        <div class="card-body">
+          <h5>Ivana</h5>
+          <p>Grupni trening</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 mb-4">
+      <div class="card trainer-card">
+        <img src="img/personalnitrener.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Marija</h5>
+          <p>Personalni trening</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3 mb-4">
+      <div class="card trainer-card">
+        <img src="img/nutricionistica.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Lana</h5>
+          <p>Nutricionistica</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- GRUPNI TRENING -->
+<section class="container py-3">
+  <div class="p-4 bg-light text-center">
+    <h3>Podaci o grupnim treninzima</h3>
+    <p>Različiti programi, motivirajuća atmosfera i rad u grupi za maksimalne rezultate.</p>
+  </div>
+</section>
+<!-- PERSONALNI TRENING -->
+<section class="container py-3">
+  <div class="p-4 bg-light text-center">
+    <h3>Podaci o personalnim treninzima</h3>
+    <p>Individualni pristup, prilagođeni planovi i rad 1 na 1 s trenerom.</p>
+  </div>
+</section>
+
+<!-- PROGRAMI -->
+<section id="programi" class="container py-5">
+<h2 class="text-center mb-4">Programi</h2>
+<div class="row g-4">
+    <div class="col-md-4"><div class="card p-3"><span class="badge bg-danger mb-2">Popularno</span><h4>Strength</h4><p>Izgradnja snage</p></div></div>
+    <div class="col-md-4"><div class="card p-3"><span class="badge bg-success mb-2">Novo</span><h4>Cardio</h4><p>Kondicija</p></div></div>
+    <div class="col-md-4"><div class="card p-3"><h4>HIIT</h4><p>Intenzivni trening</p></div></div>
+    <div class="col-md-4"><div class="card p-3"><h4>Yoga</h4><p>Fleksibilnost</p></div></div>
+    <div class="col-md-4"><div class="card p-3"><span class="badge bg-warning mb-2">Za početnike</span><h4>CrossFit</h4><p>Kombinirani trening</p></div></div>
+    <div class="col-md-4"><div class="card p-3"><h4>Pilates</h4><p>Izdržljivost</p></div></div>
+</div>
+</section>
+
+    <!-- ============================================
+         CJENIK — radi: [Content Dev]
+         Branch: feature/cjenik
+         ============================================ -->
+
+    <!-- CJENIK -->
+<section id="cjenik" class="container py-5 text-center">
+  <h2 class="mb-5">Cjenik</h2>
+  <div class="row">
+
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-body">
+          <h4>Tjedna</h4>
+          <h3>15€</h3>
+          <ul class="list-group">
+            <li class="list-group-item">Teretana</li>
+            <li class="list-group-item">Grupni treninzi</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card border-primary">
+        <div class="card-body">
+          <h4>Mjesečna <span style="background-color: #4C0827; border-radius: 5px; padding-left: 2px; padding-right: 2px; color: white;">Best</span></h4>
+          <h3>40€</h3>
+          <ul class="list-group">
+            <li class="list-group-item">Sve uključeno</li>
+            <li class="list-group-item">Trener</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card">
+        <div class="card-body">
+          <h4>Godišnja</h4>
+          <h3>300€</h3>
+          <ul class="list-group">
+            <li class="list-group-item">VIP</li>
+            <li class="list-group-item">Popust</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    <!-- TODO: Sekcija "Cjenik članarina".
+         3 pricing kartice (col-md-4):
+         - Osnovno (npr. 30 KM/mj)
+         - Standard (npr. 50 KM/mj) — istaknuto/preporučeno
+         - Premium (npr. 80 KM/mj)
+
+         Svaka kartica: naziv, cijena, lista prednosti
+         (Bootstrap list-group ili custom lista s ✓),
+         CTA gumb. Srednja kartica vizualno istaknuta
+         (border, bg, badge "Najpopularnije"). -->
+
+
+    <!-- ============================================
+         RASPORED + FAQ — radi: [Content Dev]
+         Branch: feature/raspored-faq
+         ============================================ -->
+
+    <!-- TODO: Raspored sekcija — Bootstrap table
+         s danima u tjednu i satnicama treninga.
+         Stilizirana tablica (table-dark ili table-striped).
+
+         FAQ sekcija — Bootstrap accordion,
+         min. 5 pitanja o članarini, rasporedu,
+         opremi, personalizaciji programa. -->
+
+ <!-- RASPORED -->
+<section id="raspored" class="container py-5">
+  <h2 class="text-center mb-5">Raspored</h2>
+  <table class="table  table-striped">
+    <tr><th>Dan</th><th>Program</th></tr>
+    <tr><td>Ponedjeljak</td><td>Cardio</td></tr>
+    <tr><td>Utorak</td><td>CrossFit</td></tr>
+    <tr><td>Srijeda</td><td>Yoga</td></tr>
+    <tr><td>Četvrtak</td><td>HIIT</td></tr>
+    <tr><td>Petak</td><td>Strength</td></tr>
+    <tr><td>Subota</td><td>Pilates</td></tr>
+  </table>
+</section>
+
+<!-- FAQ -->
+<section class="container py-5">
+  <h2 class="text-center mb-5">FAQ</h2>
+  <div class="accordion" id="faq">
+
+    <div class="accordion-item">
+      <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#q1">Radno vrijeme?</button>
+      <div id="q1" class="accordion-collapse collapse" data-bs-parent="#faq">
+        <div class="accordion-body">06-23h</div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#q2">Dostupnost nutricionistice?</button>
+      <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq">
+        <div class="accordion-body">Od ponedjeljka do petka 12-16h</div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#q3">Početnici?</button>
+      <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faq">
+        <div class="accordion-body">Da, svi su dobrodošli</div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#q4">Parking?</button>
+      <div id="q4" class="accordion-collapse collapse" data-bs-parent="#faq">
+        <div class="accordion-body">Besplatan parking</div>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#q5">Prijava?</button>
+      <div id="q5" class="accordion-collapse collapse" data-bs-parent="#faq">
+        <div class="accordion-body">Online ili u teretani</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+    <!-- ============================================
+         KONTAKT + FOOTER — radi: [Lead Dev]
+         Branch: feature/kontakt-footer
+         ============================================ -->
+
+    <!-- TODO: Kontakt sekcija — forma (ime, email,
+         telefon, program koji zanima, poruka)
+         i informacije pored (adresa, tel, radno vrijeme).
+         Dismissible alert: "Popust 20% za prve 3 mjesece!"
+
+         Footer: tamna pozadina, logo, kratki opis,
+         navigacijski linkovi, copyright. -->
+<!-- KONTAKT                                            HELENA BARAĆ-->
+<section class="container py-5" id="kontakt">
+  <h2 class="text-center mb-5">Kontakt</h2>
+  <form>
+    <input class="form-control mb-3" placeholder="Ime">
+    <input class="form-control mb-3" placeholder="Email">
+    <input class="form-control mb-3" placeholder="Telefon">
+    <textarea class="form-control mb-3" placeholder="Poruka"></textarea>
+    <button class="btn btn-custom">Pošalji</button>
+  </form>
+</section>
+<!-- FOOTER                                                        HELENA BARAĆ -->
+<footer class="text-white text-center p-4">
+  <p class="linkfooter">
+  <a class="nav-link" href="#treneri">Treneri</a> |
+  <a class="nav-link" href="#programi">Programi</a> |
+  <a class="nav-link" href="#cjenik">Cijene</a> |
+  <a class="nav-link" href="#raspored">Raspored</a> |
+  <a class="nav-link" href="#faq">Faq</a> |
+  <a class="nav-link" href="#kontakt">Kontakt</a>
+  </p>
+  <p>© 2026 Lady´s stronghold</p>
+</footer>
+
+
+    <!-- Modal — postani član -->
+    <!-- TODO: Modal s formom za prijavu: ime, email,
+         odabir programa (select), početak (date).
+         Otvara se s navbar gumba i CTA gumba u herou. -->
+<!-- BOOTSTRAP MODAL                                               HELENA BARAĆ-->
+<div class="modal fade" id="bsModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5>Prijava</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <input class="form-control mb-2" placeholder="Ime">
+        <input class="form-control mb-2" placeholder="Email">
+        <input class="form-control mb-2" placeholder="Telefon">
+        <textarea class="form-control mb-2" placeholder="Poruka"></textarea>
+        <button class="btn btn-primary w-100">Pošalji</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
