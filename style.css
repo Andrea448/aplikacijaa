@@ -171,3 +171,9 @@ footer {
         max-width: 25%;
     }
 } 
+.vjezba{
+     background: #fff;
+        border-radius: 10px;
+        overflow: hidden;
+        animation: fadeIn 0.3s ease;
+}

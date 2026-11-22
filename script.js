@@ -1,4 +1,4 @@
-const apiUrl = 'https://exercisedb.p.rapidapi.com/exercises/bodyPartList';
+const apiUrl = 'https://exercisedb.p.rapidapi.com/exercises/name/glute?limit=10&sortOrder=ascending&sortMethod=id&offset=0';
 const options = {
 	method: 'GET',
 	headers: {
@@ -13,7 +13,7 @@ async function dohvatiPodatke() {
 
 	const prikaz = document.querySelector(".vjezba")
 	data.forEach(podatak => {
-		prikaz.innerHTML += podatak.name; 
+		prikaz.innerHTML += `<h3>${podatak.name}</h3>`; 
 	})
 }
 dohvatiPodatke();
