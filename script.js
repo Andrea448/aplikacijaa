@@ -11,9 +11,12 @@ async function dohvatiPodatke() {
     const data=await response.json();
     console.log(data);
 
-	const prikaz = document.querySelector(".vjezba")
+	const prikaz = document.querySelector(".vjezba2")
 	data.forEach(podatak => {
-		prikaz.innerHTML += `<h3>${podatak.name}</h3>`; 
+		prikaz.innerHTML += `<div class="kartica"><h3>${podatak.name}</h3>
+		                    <p>${podatak.bodyPart}</p>
+							</div>`; 
+
 	})
 }
 dohvatiPodatke();

@@ -176,4 +176,20 @@ footer {
         border-radius: 10px;
         overflow: hidden;
         animation: fadeIn 0.3s ease;
+    
+}
+
+.kartica{
+    width: 200px;
+    padding: 15px;
+    border: 1px solid gray;
+    border-radius: 8px;
+}
+
+.vjezba2{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    color: white;
+    margin-top: 40px;
 }
