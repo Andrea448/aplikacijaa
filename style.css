@@ -187,10 +187,14 @@ footer {
 }
 
 .vjezba2{
-    display: flex;
+      display: flex;
     flex-wrap: wrap;
     gap: 15px;
     color: white;
     margin-top: 40px;
+    
+}
+#detalji{
+    color: white;
 }
 

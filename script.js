@@ -15,18 +15,20 @@ async function dohvatiPodatke() {
 	data.forEach(podatak => {
 		prikaz.innerHTML += `<div class="kartica"><h3>${podatak.name}</h3>
 		                    <p>${podatak.bodyPart}</p>
-							<p class="detalji" >Klikni za detaljnije</p>
+							<p class="detalji" data-id="${podatak.id}">Klikni za detaljnije</p>
 							</div>`; 
         
 	})
 	const gumbi = document.querySelectorAll(".detalji");
 	gumbi.forEach(gumb=> {
 		gumb.addEventListener("click" , ()=> {
-			alert("Kliknuli ste na detalje!");
+			const id = gumb.dataset.id;
+const odabrani = data.find(p=> p.id == id);
+ document.querySelector("#detalji").innerHTML= `<p>${odabrani.instructions}</p>`;
 		});
 	});
 }
- 
+
 dohvatiPodatke();
 
 
