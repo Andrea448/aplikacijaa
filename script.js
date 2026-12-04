@@ -20,15 +20,22 @@ async function dohvatiPodatke() {
         
 	})
 	const gumbi = document.querySelectorAll(".detalji");
-	gumbi.forEach(gumb=> {
+		gumbi.forEach(gumb=> {
 		gumb.addEventListener("click" , ()=> {
-			const id = gumb.dataset.id;
-const odabrani = data.find(p=> p.id == id);
- document.querySelector("#detalji").innerHTML= `<p>${odabrani.instructions}</p>`;
+		const id = gumb.dataset.id;
+	const odabrani = data.find(p=> p.id == id);
+ 		document.querySelector("#detalji").innerHTML= `<p>${odabrani.instructions}</p>`;
 		});
 	});
-}
 
+} 
+document.querySelector("#trazi").addEventListener("click", () => {
+	const pojam = document.querySelector("#pretraga").value.trim();
+	if (pojam !== "") {
+      dohvatiPodatke(pojam);
+	  console.log(document.querySelector("#trazi"))
+	}
+});
 dohvatiPodatke();
 
 
