@@ -1,4 +1,3 @@
-const apiUrl = 'https://exercisedb.p.rapidapi.com/exercises/name/glute?limit=10&sortOrder=ascending&sortMethod=id&offset=0';
 const options = {
 	method: 'GET',
 	headers: {
@@ -6,18 +5,18 @@ const options = {
 		'x-rapidapi-host': 'exercisedb.p.rapidapi.com'
 	}
 };
-async function dohvatiPodatke() {
+async function dohvatiPodatke(pojam) {
+	const apiUrl = `https://exercisedb.p.rapidapi.com/exercises/name/`+encodeURIComponent(pojam)+`?limit=10&sortOrder=ascending&sortMethod=id&offset=0`;
     const response= await fetch(apiUrl, options);
     const data=await response.json();
     console.log(data);
-
 	const prikaz = document.querySelector(".vjezba2")
+	prikaz.innerHTML = "";
 	data.forEach(podatak => {
 		prikaz.innerHTML += `<div class="kartica"><h3>${podatak.name}</h3>
 		                    <p>${podatak.bodyPart}</p>
 							<p class="detalji" data-id="${podatak.id}">Klikni za detaljnije</p>
 							</div>`; 
-        
 	})
 	const gumbi = document.querySelectorAll(".detalji");
 		gumbi.forEach(gumb=> {
@@ -32,8 +31,7 @@ async function dohvatiPodatke() {
 document.querySelector("#trazi").addEventListener("click", () => {
 	const pojam = document.querySelector("#pretraga").value.trim();
 	if (pojam !== "") {
-      dohvatiPodatke(pojam);
-	  console.log(document.querySelector("#trazi"))
+      dohvatiPodatke(encodeURIComponent(pojam));
 	}
 });
 dohvatiPodatke();
