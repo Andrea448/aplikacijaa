@@ -11,7 +11,7 @@ async function dohvatiPodatke(pojam) {
     const data=await response.json();
     console.log(data);
 	const prikaz = document.querySelector(".vjezba2")
-	prikaz.innerHTML = "";
+	prikaz.innerHTML = "";  //ovdje sam stavio da se innerHTML prazni prije nego što se dodaju nove kartice, kako bi se izbjeglo dupliciranje rezultata
 	data.forEach(podatak => {
 		prikaz.innerHTML += `<div class="kartica"><h3>${podatak.name}</h3>
 		                    <p>${podatak.bodyPart}</p>
